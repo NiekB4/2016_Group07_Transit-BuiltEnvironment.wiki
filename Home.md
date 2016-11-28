@@ -1,34 +1,27 @@
 **Spatial Decision Support Systems - Group 7**
 
-Neeraj Sirdeshmukh
-Cheng-Kai Wang
+Neeraj Sirdeshmukh,
+Cheng-Kai Wang,
 Niek Bebelaar
 
-User Concept
-
+**User Concept**
+![](https://images.our-assets.com/fullcover/2000x/9783639219852.jpg)
 **Select one of the scenarios**
 We chose the urban planning scenario. 
-
 
 **Select one user group**
 The user group is the group of urban planners that work at the municipality office in Rotterdam. These are the people that will be using our SDSS tool to aid in their decision making and in their daily duties and responsibilities. 
 
-
 **Define one application/activity**
 Our goal is to build a Spatial Decision Support System that will aid municipality planners in Rotterdam in determining where to build a new public transport stop within the city. This could be a bus, train, or tram stop. We will look at a variety of factors, such as distance and time to existing transport stops, population density, land use, cost (based on all these factors), current modal share and other factors to generate an output raster or vector layer that displays the most suitable areas for constructing the new public transport node. 
 
-
 **Develop a use case, tell a story for the actor**
 Kees Stam is an urban planner who works at the Gemeente office in Rotterdam. He has been working there for a couple of years now. He drives to his workplace every day. Over the course of the past couple of years, he has witnessed the immense congestion on the roads due to the rapid increase in vehicles in the city. He notices after every couple of months, it takes him longer and longer to reach his office in the morning and come back to his home in the evening, especially during the rush hour. He seeks the understand and analyze the current traffic patterns within the city, and discuss these with his colleagues at the meeting he has with his team today. Kees finds out at the meeting that the city of Rotterdam has enough of a budget to initiate a project to construct a new public transport stop in the city. One of the main goals of such a project is to increase the percentage of people with access to public transport, and decrease the dependence on the car as a means of transportation. Moreover, he decides to use our SDSS tool to aid in this effort. Using this tool will enable him to assist decision makers in determining which areas within the city are most suitable for constructing a new public transport stop. He informs his colleagues and gets a lot of appreciation for his invaluable insight and input during the meeting. At the end of the long workday, Kees goes home with a peace of mind. 
-
 
 **Make diagrams of the user tasks flow**
 
 
 
 
-
-
 **Mockup of GUI in QT Designer**
-
 
