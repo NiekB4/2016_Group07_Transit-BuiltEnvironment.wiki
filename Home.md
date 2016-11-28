@@ -20,8 +20,7 @@ Kees Stam is an urban planner who works at the Gemeente office in Rotterdam. He 
 
 **Make diagrams of the user tasks flow**
 
-https://github.com/NiekB4/GEO1005-Group7/blob/master/Schermafbeelding%202016-11-28%20om%2020.43.09.png
-
+https://github.com/NiekB4/GEO1005-Group7/blob/master/Schermafbeelding%202016-11-28%20om%2020.43.09.png?raw=true
 
 
 
