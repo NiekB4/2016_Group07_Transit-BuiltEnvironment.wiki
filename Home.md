@@ -20,7 +20,6 @@ Kees Stam is an urban planner who works at the Gemeente office in Rotterdam. He 
 
 **Make diagrams of the user tasks flow**
 
-https://s21.postimg.org/gazgffr8n/Schermafbeelding_2016_11_28_om_20_43_09.png
-
+<a href='https://postimg.org/image/3wcof3zqb/' target='_blank'><img src='https://s21.postimg.org/3wcof3zqb/Schermafbeelding_2016_11_28_om_20_43_09.png' border='0' alt='postimage'/></a>
 
 **Mockup of GUI in QT Designer**
