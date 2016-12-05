@@ -4,7 +4,7 @@ Neeraj Sirdeshmukh,
 Cheng-Kai Wang,
 Niek Bebelaar
 
-**User Concept**
+_**User Concept**_
 
 **Select one of the scenarios**
 
