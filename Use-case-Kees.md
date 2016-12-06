@@ -9,3 +9,12 @@ The next step for Kees is to add public transit stops to the saved scenarios. He
 When Kees is satisfied with the scenarios he created, the next step is to make a report. Kees can choose which scenarios he wants to discuss with his fellow colleagues. Then he can select which factors are important to incorporate in the report. Maybe Kees wants to have the initial scenario, together with three new scenarios, and then select for these three scenarios how many people now are covered by public transport, the new modal share in a neighborhood, the accessibility of public transit in the neighborhood, and/or how many public transport stops there are added. Kees can choose the factors he wants to include in the statistics of the final report. For every chosen scenario, the final report shows two maps: one map of the initial scenario and one map of the computed scenario, with a value for the 'PublicTransitSuitabilityFactor' per neighborhoord. The PTSF is calculated 'under the hood' and gives Kees a quick insight in the effects of the chosen scenario. The final report also shows the statistics.
 
 After using the SDSS tool, Kees informs his colleagues and gets a lot of appreciation for his invaluable insight and input during the meeting. At the end of the long workday, Kees goes home with a peace of mind.
+
+
+**Make diagrams of the user tasks flow**
+
+https://github.com/NiekB4/GEO1005-Group7/blob/master/Schermafbeelding%202016-11-28%20om%2020.43.09.png?raw=true
+
+
+
+<a href='https://postimg.org/image/3wcof3zqb/' target='_blank'><img src='https://s21.postimg.org/gazgffr8n/Schermafbeelding_2016_11_28_om_20_43_09.png' border='0' alt='Schermafbeelding 2016-11-28 om 20.43.09'/><br /><a target='_blank' href='https://postimage.org/'>photo uploader</a><br /><br />
