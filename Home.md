@@ -5,7 +5,6 @@ Cheng-Kai Wang,
 Niek Bebelaar
 
 
-_**User Concept**_
 
 **Select one of the scenarios**
 
