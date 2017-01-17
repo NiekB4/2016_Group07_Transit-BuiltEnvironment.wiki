@@ -1,7 +1,5 @@
-Welcome to the 2016_Group07_Transit-BuiltEnvironment wiki!
-
-**Spatial Decision Support Systems - Group 7**
-
+Welcome to the wiki for the Public Transit Stop Calculator!<br>
+**Spatial Decision Support Systems - Group 7**<br>
 Neeraj Sirdeshmukh, <br>
 Cheng-Kai Wang, <br>
 Niek Bebelaar
@@ -16,7 +14,6 @@ Welcome at the wiki belonging to the urban planning tool ‘Public Transit Stop 
 3. Use Case <br>
 4. Data input/output requirements and data model <br>
 5. Analysis functions and parameters <br>
-6. Data visualisation designs <br>
 
 **User group**<br>
 The user group is the group of urban planners that work at the municipality office in Rotterdam. These are the people that will be using our SDSS tool to aid in their decision making and in their daily duties and responsibilities. 
