@@ -10,11 +10,12 @@ Welcome at the wiki belonging to the urban planning tool ‘Public Transit Stop 
 
 **Pages** <br>
 0. Home <br>
-1. Need for the tool and intended users <br>
-2. Quick start guide for the tool <br>
-3. Use Case <br>
-4. Data input/output requirements and data model <br>
-5. Analysis functions and parameters <br>
+1. [Need for the tool and intended users](https://github.com/NiekB4/2016_Group07_Transit-BuiltEnvironment/wiki/1.-Need-for-the-tool-and-intended-users) <br>
+2. [Quick start guide for the tool](https://github.com/NiekB4/2016_Group07_Transit-BuiltEnvironment/wiki/2.-Quick-start-guide-for-the-tool) <br>
+3. [Use Case](https://github.com/NiekB4/2016_Group07_Transit-BuiltEnvironment/wiki/3.-Use-case) <br>
+4. [Data input/output requirements and data model](https://github.com/NiekB4/2016_Group07_Transit-BuiltEnvironment/wiki/4.-Data-input-&-output-requirements-and-UML-diagram) <br>
+5. [Analysis functions and parameters](https://github.com/NiekB4/2016_Group07_Transit-BuiltEnvironment/wiki/5.-Analysis-functions-and-parameters) <br>
+6. [Some remarks](https://github.com/NiekB4/2016_Group07_Transit-BuiltEnvironment/wiki/6.-Some-remarks)<br>
 
 **User group**<br>
 The user group is the group of urban planners that work at the municipality office in Rotterdam. These are the people that will be using our SDSS tool to aid in their decision making and in their daily duties and responsibilities. 
